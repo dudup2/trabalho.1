@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flexbox - Aula de CSS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="flexbox.css">
+</head>
+<body>
+
+  <header>
+    <h1>Flexbox - Aula de CSS</h1>
+    <a href="index.html">⬅ Voltar ao Hub</a>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>O que é Flexbox?</h2>
+      <p>
+        O <strong>Flexbox</strong> é um modelo de layout unidimensional —  
+        ele organiza os elementos em linha (<code>row</code>) ou em coluna (<code>column</code>).
+      </p>
+      <p>
+        É ideal para centralizar, alinhar e distribuir elementos de forma prática e responsiva.
+      </p>
+    </section>
+
+    <section>
+      <h2>Propriedades Principais</h2>
+      <ul>
+        <li><code>display: flex;</code> — ativa o modo flex no contêiner.</li>
+        <li><code>flex-direction</code> — define a direção dos itens (<code>row</code> ou <code>column</code>).</li>
+        <li><code>justify-content</code> — alinha horizontalmente.</li>
+        <li><code>align-items</code> — alinha verticalmente.</li>
+        <li><code>gap</code> — adiciona espaçamento entre os itens.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Exemplo Prático</h2>
+      <div class="demo flex-demo">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+      </div>
+
+      <pre><code>
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+      </code></pre>
+    </section>
+
+    <section>
+      <h2>Direções do Flexbox</h2>
+      <div class="demo flex-directions">
+        <div class="flex-row">
+          <p><strong>flex-direction: row</strong></p>
+          <div class="container">
+            <div class="box">A</div>
+            <div class="box">B</div>
+            <div class="box">C</div>
+          </div>
+        </div>
+
+        <div class="flex-column">
+          <p><strong>flex-direction: column</strong></p>
+          <div class="container">
+            <div class="box">A</div>
+            <div class="box">B</div>
+            <div class="box">C</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="teste-css">
+      <h2>🧩 Área de Testes</h2>
+      <p>Altere as propriedades no arquivo <strong>flexbox.css</strong> e veja como o layout muda.</p>
+
+      <div class="teste-container">
+        <div class="caixa caixa1">1</div>
+        <div class="caixa caixa2">2</div>
+        <div class="caixa caixa3">3</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Flexbox - CSS Moderno</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grid - Aula de CSS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="grid.css">
+</head>
+<body>
+
+  <header>
+    <h1>Grid - Aula de CSS</h1>
+    <a href="index.html">⬅ Voltar ao Hub</a>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>O que é o CSS Grid?</h2>
+      <p>
+        O <strong>CSS Grid</strong> é um sistema bidimensional de layout —  
+        ele permite organizar elementos em linhas e colunas de forma precisa e flexível.
+      </p>
+      <p>
+        Diferente do Flexbox, o Grid trabalha com linhas <em>e</em> colunas ao mesmo tempo.
+      </p>
+    </section>
+
+    <section>
+      <h2>Estrutura Básica</h2>
+      <pre><code>
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+      </code></pre>
+    </section>
+
+    <section>
+      <h2>Exemplo Prático</h2>
+      <div class="demo grid-demo">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Controle de Linhas e Colunas</h2>
+      <p>
+        Você pode usar <code>grid-column</code> e <code>grid-row</code> para definir o  
+        quanto um item ocupa dentro do grid.
+      </p>
+
+      <div class="demo grid-span">
+        <div class="item a">A</div>
+        <div class="item b">B</div>
+        <div class="item c">C</div>
+        <div class="item d">D</div>
+      </div>
+    </section>
+
+    <section class="teste-css">
+      <h2>🧩 Área de Testes</h2>
+      <p>Experimente alterar o número de colunas no arquivo <strong>grid.css</strong>.</p>
+
+      <div class="teste-container">
+        <div class="caixa caixa1">1</div>
+        <div class="caixa caixa2">2</div>
+        <div class="caixa caixa3">3</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>CSS Grid - Layout Bidimensional</p>
+  </footer>
+
+</body>
+</html>

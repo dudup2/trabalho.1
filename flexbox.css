@@ -1,0 +1,89 @@
+.flex-demo {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+.item {
+  background: #00d8ff;
+  color: #000;
+  font-weight: bold;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.flex-directions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.flex-directions .container {
+  display: flex;
+  background: rgba(255,255,255,0.05);
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.flex-row .container {
+  flex-direction: row;
+  gap: 10px;
+}
+
+.flex-column .container {
+  flex-direction: column;
+  gap: 10px;
+  height: 220px;
+}
+
+.box {
+  background: #00d8ff;
+  color: #000;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* ====== Área de Testes ====== */
+.teste-css {
+  background: rgba(255,255,255,0.05);
+  margin-top: 40px;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.teste-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.caixa {
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+}
+
+.caixa1 { background: lightcoral; }
+.caixa2 { background: lightblue; }
+.caixa3 { background: lightgreen; }
